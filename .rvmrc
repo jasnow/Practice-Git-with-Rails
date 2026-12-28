@@ -1,1 +1,1 @@
-rvm use ruby-4.0.10@ruby4.0-rails8.1 --create
+rvm use ruby-4.1.0@ruby4.1-rails8.1 --create
